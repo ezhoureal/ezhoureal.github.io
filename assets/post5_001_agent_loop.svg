@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 400" width="850" height="400" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#38bdf8"/></marker>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#fbbf24"/></marker>
+    <marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#94a3b8"/></marker>
+  </defs>
+  <rect width="850" height="400" rx="10" fill="#0f172a"/>
+
+  <!-- CPU cap: engine, harness and tools; the environment is outside -->
+  <path d="M40 60 H810 V375 H460 V200 H40 Z" fill="#1e293b" stroke="#64748b" stroke-width="1.5" stroke-linejoin="round"/>
+  <text x="40" y="42" fill="#f8fafc" font-size="14" font-weight="700">CPU cap: vLLM host processes, harness, tools</text>
+
+  <rect x="70" y="85" width="260" height="90" rx="6" fill="#0284c7" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="200" y="124" fill="#fff" font-size="16" font-weight="700" text-anchor="middle">Inference engine</text>
+  <text x="200" y="148" fill="#e0f2fe" font-size="13" text-anchor="middle">vLLM</text>
+
+  <rect x="520" y="85" width="260" height="90" rx="6" fill="#92400e" stroke="#fbbf24" stroke-width="1.5"/>
+  <text x="650" y="124" fill="#fff" font-size="16" font-weight="700" text-anchor="middle">Agent harness</text>
+  <text x="650" y="148" fill="#fef3c7" font-size="13" text-anchor="middle">Kimi-Code</text>
+
+  <rect x="520" y="260" width="260" height="90" rx="6" fill="#92400e" stroke="#fbbf24" stroke-width="1.5"/>
+  <text x="650" y="299" fill="#fff" font-size="16" font-weight="700" text-anchor="middle">Tools</text>
+  <text x="650" y="323" fill="#fef3c7" font-size="13" text-anchor="middle">shell, tests, browser, MCP servers</text>
+
+  <rect x="70" y="260" width="260" height="90" rx="6" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <text x="200" y="299" fill="#f8fafc" font-size="16" font-weight="700" text-anchor="middle">Environment</text>
+  <text x="200" y="323" fill="#94a3b8" font-size="13" text-anchor="middle">VMs, websites, remote APIs</text>
+
+  <g stroke-width="2" fill="none">
+    <path d="M518 116 H334" stroke="#38bdf8" marker-end="url(#b)"/>
+    <path d="M332 146 H516" stroke="#38bdf8" marker-end="url(#b)"/>
+    <path d="M635 177 V256" stroke="#fbbf24" marker-end="url(#a)"/>
+    <path d="M665 258 V179" stroke="#fbbf24" marker-end="url(#a)"/>
+    <path d="M518 305 H334" stroke="#94a3b8" marker-end="url(#g)"/>
+  </g>
+  <g font-size="13" fill="#cbd5e1">
+    <text x="425" y="106" text-anchor="middle">prompt</text>
+    <text x="425" y="166" text-anchor="middle">tokens</text>
+    <text x="396" y="295" text-anchor="middle">acts on</text>
+  </g>
+</svg>
