@@ -169,7 +169,7 @@ BCP: BrowseComp+, MCP: MCP-Atlas, MLE: MLE-bench, OSW: OSWorld, SWE: SWE-bench+,
 
 No component retires more than half its slots, and bad speculation averages 5%.
 
-**Negative side studies: cache contention and cold starts.** Before settling on Q1–Q3, we tested two interference hypotheses; both effects were real but too small to matter: (1)~*L3 cache eviction:* regardless of how tools are placed across cores, vLLM refills its L2 from L3 or DRAM fewer than 0.2 times per thousand instructions, indicating tools do not evict vLLM's working set. (2)~*Cold CPU after waits:* inserting random 0, 1, 5, or 30 s waits before shell calls increases cycles by 11% on short calls (&lt;100 ms) after a 30 s wait (*p* ≈ 0.005), but the penalty plateaus beyond 2 s and such short calls account for only ~1% of tool cycles.
+**Negative side studies: cache contention and cold starts.** Before settling on Q1–Q3, we tested two interference hypotheses; both effects were real but too small to matter: (1) *L3 cache eviction:* regardless of how tools are placed across cores, vLLM refills its L2 from L3 or DRAM fewer than 0.2 times per thousand instructions, indicating tools do not evict vLLM's working set. (2) *Cold CPU after waits:* inserting random 0, 1, 5, or 30 s waits before shell calls increases cycles by 11% on short calls (&lt;100 ms) after a 30 s wait (*p* ≈ 0.005), but the penalty plateaus beyond 2 s and such short calls account for only ~1% of tool cycles.
 
 ### 5.3 What Fills the Agents' Kernel Time? {#sec-kernel}
 
